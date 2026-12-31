@@ -1,0 +1,15 @@
+# Web app
+fastapi
+uvicorn
+python-multipart
+httpx
+
+# Pages: PDF, pictures and OCR
+pillow>=10.1
+numpy>=1.26
+pypdfium2>=4.30
+rapidocr>=3.10,<4
+onnxruntime>=1.18
+
+# Tests
+pytest
