@@ -1,0 +1,33 @@
+main,header.top{max-width:1320px}
+main{padding-bottom:48px}
+.desk{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+.side{display:grid;gap:20px}
+.viewer{position:sticky;top:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{padding:6px 12px;background:transparent;color:var(--ink);border-color:var(--line);font-weight:500}
+.tabs button[aria-selected=true]{background:var(--tint);border-color:var(--accent);color:var(--accent)}
+#pages{max-height:calc(100vh - 170px);overflow:auto;margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.sheet{position:relative;margin:0 0 10px}
+.sheet img{display:block;width:100%;height:auto}
+.mark{position:absolute;border:2px solid #c2410c;background:#f59e0b40;border-radius:3px;pointer-events:none;animation:show .35s ease-out}
+.mark.ok{border-color:#0f6b4f;background:#34d39938}
+@keyframes show{from{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){.mark{animation:none}}
+.word{position:absolute;padding:0;border:1px solid transparent;border-radius:2px;background:transparent}
+.word:hover,.word:focus-visible{background:#2563eb33;border-color:#2563eb}
+.word.chosen{background:#2563eb55;border-color:#2563eb}
+.row.tight{margin-top:6px;flex-wrap:nowrap}.row.tight input{flex:1;min-width:0}
+.check{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px}
+.check p{margin:2px 0 0;font-size:.93rem}
+.tag.wait{background:#fdf3d7;color:#7a5200}
+@media (prefers-color-scheme:dark){.tag.wait{background:#3a2f12;color:#f0cf7a}}
+.check .tag{justify-self:start;align-self:start}
+.places{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+button.place{font-weight:500;font-size:.85rem;padding:3px 9px;background:transparent;color:var(--ink);border-color:var(--line);text-align:left;overflow-wrap:anywhere}
+button.place:hover,button.place.on{border-color:var(--accent);background:var(--tint)}
+.answer{border-top:1px solid var(--line);padding:12px 0 4px;margin-top:12px}
+.answer strong{display:block;overflow-wrap:anywhere}
+#values td{overflow-wrap:anywhere}#values td:first-child{color:var(--soft);width:30%}#values td:last-child{text-align:right}
+#values button{padding:3px 9px;font-size:.85rem}
+#values input{width:100%}
+@media (max-width:900px){.desk{grid-template-columns:minmax(0,1fr)}.viewer{position:static}#pages{max-height:70vh}}
